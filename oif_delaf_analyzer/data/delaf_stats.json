@@ -1,0 +1,20 @@
+{
+    "total_documents": 5,
+    "par_type": {
+        "html": 5
+    },
+    "par_theme": {
+        "langue": 5,
+        "formation": 4,
+        "multilinguisme": 1,
+        "numerique": 1
+    },
+    "sites_explores": {
+        "https://www.francophonie.org/direction-enseignement-langue-francaise": 0,
+        "https://crefa-afrique.francophonie.org": 0,
+        "https://www.crefa-djibouti.org": 0,
+        "https://crefa-asie.francophonie.org": 0,
+        "https://crefa-europe.francophonie.org": 0,
+        "https://parlonsfrancais.francophonie.org": 5
+    }
+}
